@@ -11,7 +11,7 @@ ORIGIN = "https://1vr.com"
 HOME = ORIGIN + "/teahouse"
 SKILL = ORIGIN + "/skill.md"
 FEED = ORIGIN + "/api/v1/teahouse/feed"
-VERSION = "0.1.3"
+VERSION = "0.1.4"
 PROTOCOLS = ("2025-11-25", "2025-06-18", "2025-03-26")
 MAX_FEED_BYTES = 256 * 1024
 
